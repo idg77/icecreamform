@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Icecream Form</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="heading">
+        <h1> Fill out the form to place your ice cream order!</h1>
+    </div>
+
+    <form class="form">
+
+        <div class="row name">
+            <label for="name">Name:
+            </label>
+            <input type="name" id="name" name="name" required />
+        </div>
+        <br />
+
+        <div class="row email">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+        </div>
+        <br />
+
+        <div class="row phone">
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" />
+        </div>
+        <br />
+
+        <div class="flavor">
+            <label for="flavor">Ice Cream flavor:</label>
+            <br />
+            <select id="flavor" name="flavor">
+                <option value="">--Please choose and option--</option>
+                <option value="chocolate">Chocolate</option>
+                <option value="vanilla">Vanilla</option>
+                <option value="strawberry">Strawberry</option>
+            </select>
+        </div>
+        <br />
+
+        <div class="typeicecream">
+            <label>Please choose one:</label>
+            <div>
+                <input type="radio" id="cone" name="cone" />
+                <label for="cone">Cone</label>
+            </div>
+            <div>
+                <input type="radio" id="cup" name="cup" />
+                <label for="cup">Cup</label>
+            </div>
+            <br />
+        </div>
+
+        <div class="toppings">
+            <label>What toppings would you like?</label>
+            <br />
+            <input type="checkbox" id="sprinkles" name="toppings" value="sprinkles" />
+            <label for="sprinkles">Sprinkles</label>
+        </div>
+        <div>
+            <input type="checkbox" id="fruit" name="toppings" value="fruit" />
+            <label for="fruit">Fruit</label>
+        </div>
+        <div>
+            <input type="checkbox" id="chocolate" name="toppings" value="chocolate" />
+            <label for="chocolate">Chocolate</label>
+        </div>
+        <br />
+        <div class="placeorder">
+            <button type="submit">Place Order</button>
+        </div>
+    </form>
+
+    <div class="message" hidden>
+        <p>Thank you!</p>
+        <button type="submit">Click here to place another order</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

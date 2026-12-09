@@ -1,0 +1,82 @@
+html {
+	box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+	box-sizing: inherit;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Mouse+Memoirs&family=Titan+One&display=swap");
+
+:root {
+	--pink: #edd0e4;
+	--darkpink: #a842c4;
+	--white: #ffffff;
+	--teal: #9159a4;
+	--gray: #dce4e4;
+	--yellow: #f7f7c6;
+	--blue: #b3cdd7;
+	--grayblue: #7d939e;
+}
+h1 {
+	color: var(--darkpink);
+	font-family: "Titan One", sans-serif;
+	display: inline-block;
+}
+img {
+	display: block;
+	width: 450px;
+	margin-left: 1rem;
+}
+
+body {
+	font-family: "Mouse Memoirs", sans-serif;
+	background-color: var(--gray);
+	text-align: center;
+	padding: 4rem;
+}
+form {
+	display: inline-block;
+	padding: 2rem;
+	text-align: left;
+	background-color: var(--blue);
+	color: var(--white);
+	width: 450px;
+	border-radius: 10px;
+	margin: 0 auto;
+}
+button {
+	color: var(--grayblue);
+	padding: 0.5rem;
+	border-radius: 5px;
+	font-weight: bold;
+	margin-top: 2rem;
+}
+body .placeorder {
+	text-align: center;
+}
+.row {
+	display: flex;
+	justify-content: space-between;
+}
+select {
+	width: 100%;
+	padding: 0.3rem;
+}
+.row input {
+	width: 70%;
+}
+.message {
+	display: none;
+	padding: 4rem;
+	text-align: center;
+	background-color: var(--blue);
+	color: var(--white);
+	width: 450px;
+	border-radius: 10px;
+	font-size: 40px;
+}
+.message button {
+	margin: 0;
+}
